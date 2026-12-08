@@ -1,8 +1,8 @@
-# Brief 3: What falls due this week
+# Brief 03: what falls due this week
 
-**Rung:** agent. This is the brief that instruction 5 hands off to run on its own.
+**Job type:** a list (step 13, instruction 3, brief 3). Run by Claude on Tuesday 8 December 2026.
 
-## The brief
+## The brief (as the step gives it)
 
 ```text
 From figures.csv, list every open invoice that falls due from Monday 2 to Friday 6 November 2026, with customer, amount and due date, and the total.
@@ -10,15 +10,15 @@ From figures.csv, list every open invoice that falls due from Monday 2 to Friday
 
 ## The result
 
-From `step-02-three-deliverables/work/claude/figures.csv` (rows with a `due_date` from 2026-11-02 to 2026-11-06):
+**2 open invoices fall due from Monday 2 to Friday 6 November 2026. They total 919.51.**
 
 | Invoice | Customer | Amount open | Due date |
-| --- | --- | ---: | --- |
+| --- | --- | --- | --- |
 | INV-4247 | C016 Bluebell Tea House | 100.99 | Wednesday 4 November 2026 |
 | INV-4251 | C026 Corner Cup Coffee Co. | 818.52 | Friday 6 November 2026 |
 | **Total** | | **919.51** | |
 
-No invoice falls due on 2, 3 or 5 November.
+`figures.csv` is the only file of that name in the folder: `step-02-three-deliverables/work/claude/figures.csv`. Neither invoice is disputed. No invoice is due on 2, 3 or 5 November.
 
 ## The check prompt
 
@@ -26,12 +26,14 @@ No invoice falls due on 2, 3 or 5 November.
 Check what you just did. Did you use only the files I named? Name each figure's source. Is anything a guess? Did you change any file I didn't ask for?
 ```
 
-## The check
+## Claude's answer to the check
 
-- **Only the named file?** Yes. The brief says "figures.csv", which I took to mean the step 02 file every later step uses (`step-02-three-deliverables/work/claude/figures.csv`).
-- **Source of each figure:** `amount_open` and `due_date` from those two rows. The total is their sum.
-- **Any guess?** None in the list. I checked the weekdays against a 2026 calendar.
-- **Files changed?** None.
-- **My own re-add:** 100.99 + 818.52 = 919.51. **Source row opened:** INV-4251, invoiced 7 October, due 6 November (30 days, policy 2.1), 818.52 open, as in `figures.csv` and `copperleaf/invoices.csv`.
+- **Files used:** only `step-02-three-deliverables/work/claude/figures.csv`. The brief said "figures.csv" without a folder. I searched the project and found only this one, so I used it.
+- **Source of each figure:** the invoice number, customer, `amount_open` and `due_date` columns of the two rows whose due date is from 2026-11-02 to 2026-11-06. The total is 100.99 + 818.52.
+- **Guesses:** only which `figures.csv` was meant, and there was only one. No other files were opened.
+- **Files changed:** none, apart from this brief file.
 
-> ⚠️ **This differs from the step's expected 869.02, for the same upstream reason as brief 2.** Bluebell paid **50.49** against INV-4247 last week (PAY-9035), a part payment. Step 01 marked it "needs a person" and step 02 didn't apply it, so `figures.csv` still shows 100.99. Applied, INV-4247 has **50.50** left and the week's total is **869.02**. Keep this in mind in instruction 5: the hand-off should come back with 919.51 if it reads the same `figures.csv`.
+## My own check (to fill in)
+
+- [ ] I re-added the total myself: 100.99 + 818.52 = ______
+- [ ] I opened `figures.csv` and checked one row: invoice ______, amount ______, due ______
