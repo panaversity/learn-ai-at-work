@@ -52,32 +52,51 @@ Do each of these once. Where a screen looks different from what is described her
 
 **A5. Install Claude, and sign in.** Install [Claude Desktop](https://claude.com/download) and sign in. We recommend doing all the bootcamp's work in Claude. If you also want to practise in ChatGPT, which every step offers as an optional extra, install the [ChatGPT desktop app](https://chatgpt.com/download/) and sign in to it too. The book's [Set up the apps](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/set-up-the-apps/) walks you through it, including two choices to make before your first message and how to make each app ask before it acts.
 
-**A6. Let Claude make files.** In Claude Desktop, open **Settings → Capabilities** and make sure **Code execution and file creation** is on (newer versions call it **Create and edit files**). Claude needs it to make sheets, documents and slides, and to use skills ([Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), Anthropic). You will find your skills under **Customize → Skills** later in the bootcamp, when you write your first one.
+**A6. Let Claude make files.** In Claude Desktop, open **Settings → Capabilities** and make sure **Code execution and file creation** is on (newer versions call it **Create and edit files**). Claude needs it to make sheets, documents and slides, and to use skills ([Use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), Anthropic). You will find your skills under **Settings → Plugins** later in the bootcamp, when you write your first one.
 
-**A7. Create your Claude project.** In Claude Desktop, create a new project called `learn-ai-at-work`. Add your local `learn-ai-at-work` folder (the one GitHub Desktop just made) and your GitHub fork to it. Then add these project instructions (working in a project on your own folder needs a Claude Pro plan or higher; see [What it costs](../README.md#what-it-costs-two-routes)):
+**A7. Create your Claude project.** A project is where Claude works on your bootcamp folder. Working in a project on your own folder needs a Claude Pro plan or higher (see [What it costs](../README.md#what-it-costs-two-routes)).
 
-```text
-Work in my local clone of learn-ai-at-work. Read AGENTS.md first. Never commit or push: I review, commit and push in GitHub Desktop. Never change README.md files or anything in the copperleaf folder. Before any big job, tell me your plan and wait for my go-ahead.
-```
+*Create the project and link your folder:*
 
-When you add your GitHub fork, Claude asks you to connect your GitHub account: sign in to GitHub when it opens in your browser, and allow Claude to reach your `learn-ai-at-work` fork (you can limit it to that one repository). Read the screen before you allow it: it says what Claude will be able to do. If it offers read-only access, choose that.
+1. In Claude Desktop, open **Projects** and click **Create new project**.
+2. Type the project name `learn-ai-at-work`.
+3. Under **Context**, click the **+** icon and choose **Link local folder**.
+4. Select your `learn-ai-at-work` folder, the one GitHub Desktop made in A4 (in your Documents folder, if you saved it there). Select the folder itself, not a file or a folder inside it.
 
-> 🔒 **An instruction is not a lock.** "Never commit or push" is an *instruction*: Claude follows it, but an instruction doesn't stop anything technically. In this bootcamp, GitHub Desktop is the *designated* way to publish your work, but it isn't the only way that exists: depending on what you allow, Claude may also be able to run commands such as `git push` in your folder, or write to your fork through the GitHub connection. A restriction you *configured* (a setting or permission you can see) is real; one you only *assumed* is not. So check what Claude can actually reach, and keep the one protection that always works: *verification*, reading every change in GitHub Desktop before you push. Step 03 teaches these three layers properly: instruction, permission and verification.
+The project is created and opens on its main chat, with a message box at the bottom. Your `learn-ai-at-work` folder is listed under **Context**.
+
+*Add the project instructions:*
+
+1. Click the gear icon at the top of the project to open its settings.
+2. Go to **Memory**.
+3. In **Project instructions**, paste:
+
+   ```text
+   Work in my local clone of learn-ai-at-work. Read AGENTS.md first. Never commit or push: I review, commit and push in GitHub Desktop. Never change README.md files or anything in the copperleaf folder. Before any big job, tell me your plan and wait for my go-ahead.
+   ```
+
+4. Click **Save changes**, if the app shows it.
+
+You should see the instructions in **Project instructions** when you open **Memory** again. From now on, every piece of work Claude does in this project starts from them.
+
+This project works only on the folder on your computer, so it doesn't need your GitHub fork. In [step 5](../step-05-overnight-client-job/README.md) you make a second project that works on your fork in the cloud, for jobs that run while your computer is off, and you connect GitHub to Claude then.
+
+> 🔒 **An instruction is not a lock.** "Never commit or push" is an *instruction*: Claude follows it, but an instruction doesn't stop anything technically. In this bootcamp, GitHub Desktop is the *designated* way to publish your work, but it isn't the only way that exists: depending on what you allow, Claude may also be able to run commands such as `git push` in your folder, or, once you connect GitHub in step 5, write to your fork through the Claude GitHub App. A restriction you *configured* (a setting or permission you can see) is real; one you only *assumed* is not. So check what Claude can actually reach, and keep the one protection that always works: *verification*, reading every change in GitHub Desktop before you push. Step 03 teaches these three layers properly: instruction, permission and verification.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../assets/three-layers-dark.png">
   <img src="../assets/three-layers-light.png" alt="An instruction tells the AI what not to do, for example never commit or push, but the AI can still do it by mistake. A permission makes it unable to, for example no write access to your fork or ask before every action, but it is only as strong as the setting you actually configured. Verification checks afterwards that it didn&#x27;t, for example reading every change in GitHub Desktop before you push, but it works only if you really read. A restriction you configured is real; one you only assumed is not." width="100%">
 </picture>
 
-**Check what Claude can actually do.** In a new thread of your project, paste:
+**Check what Claude can actually do.** In your project's main chat, where you talk to the coordinator, paste:
 
 ```text
 Without changing anything, tell me exactly what you can do in this project: can you read and write files in my folder, run terminal commands (including git), and read or write my GitHub fork? For each, say how you know: a setting you can see, or only an assumption.
 ```
 
-Then check its answer yourself: in Claude Desktop, look at the project's settings and **Settings → Connectors**; on GitHub, open your profile picture → **Settings → Applications** to see which apps can reach your fork and whether they can write to it. In `NOTES.md`, note each thing Claude can do, and whether it is limited by a configured permission or only by the instruction. *Optional harmless test:* ask Claude to run `git status` in your folder. It only reads, and whether Claude asks you first, does it, or says it can't shows you whether it has terminal access.
+Then check its answer yourself: in Claude Desktop, look at the project's settings (its linked folder and repositories) and **Settings → Plugins** (the connectors on your account, which every project can use); on GitHub, open your profile picture → **Settings → Applications** to see which apps can reach your fork and whether they can write to it. In `NOTES.md`, note each thing Claude can do, and whether it is limited by a configured permission or only by the instruction. *Optional harmless test:* ask Claude to run `git status` in your folder. It only reads, and whether Claude asks you first, does it, or says it can't shows you whether it has terminal access.
 
-A project keeps one piece of work together, and you start a new thread inside it for each step ([Projects redesigned](https://claude.com/resources/articles/projects-redesigned), Anthropic). If you don't have projects on your account yet, open your `learn-ai-at-work` folder in the **Code** tab of Claude Desktop instead, and paste the same instructions as your first message.
+A project keeps one piece of work together. You brief Claude in the project's main chat, and its coordinator starts threads for the work itself; you don't open them ([Projects redesigned](https://claude.com/resources/articles/projects-redesigned), Anthropic). If you don't have projects on your account yet, open your `learn-ai-at-work` folder in the **Code** tab of Claude Desktop instead, and paste the same instructions as your first message. In the Code tab, start a new session wherever a step says to use the main chat or a fresh thread.
 
 > 💡 **Keep your computer awake.** When Claude works in your folder, it works on your computer, so a long job stops if the computer goes to sleep. In Claude Desktop, open **Settings → Desktop app** and turn on **Keep computer awake**. Closing a laptop's lid still puts it to sleep.
 
@@ -198,11 +217,11 @@ The disputed invoice is **INV-4199**, for **1,084.06**. Customer C001 (Harbourli
 
 ### 7. Working in a Claude project
 
-**You're ready if you can** start a thread in your Claude project, read Claude's plan before you let it start, allow or refuse a change it asks to make, and keep it from committing.
+**You're ready if you can** brief Claude in your Claude project's main chat, read Claude's plan before you let it start, allow or refuse a change it asks to make, and keep it from committing.
 
 **Test.** Do [Part C](#part-c-save-your-results), steps C1 and C2. You pass if:
 
-- your project has your `learn-ai-at-work` folder, your GitHub fork, and instructions that say never to commit or push;
+- your project has your `learn-ai-at-work` folder linked, and instructions that say never to commit or push;
 - Claude told you its plan before it created any file, and asked before it wrote `NOTES.md`;
 - at the end, GitHub Desktop shows no commit that you didn't make yourself.
 
@@ -216,7 +235,7 @@ The disputed invoice is **INV-4199**, for **1,084.06**. Customer C001 (Harbourli
 
 ## Part C: Save your results
 
-**C1. Start a thread and check your setup.** In your Claude project, start a new thread and paste:
+**C1. Brief Claude and check your setup.** In your Claude project's main chat, paste:
 
 ```text
 I'm starting the CCAO-F Bootcamp. Before we change anything, tell me in plain words what you can see in this project: which folder you are working in, what is in its copperleaf folder, and what the project instructions tell you not to do. Don't change any files yet, and never commit or push.
@@ -243,7 +262,7 @@ You don't need this section today. Later steps point here when they ask you to u
 
 ### A thread in your project, and its name
 
-- **Claude:** open your `learn-ai-at-work` project from the sidebar and start a new thread from inside it, so it can see your folder. To name a thread, click its title at the top of the conversation (or the **…** beside it in the list) and choose **Rename**. A name such as `Step 04 writer` makes it easy to find again.
+- **Claude:** open your `learn-ai-at-work` project from the sidebar. You work in its main chat, where you talk to the coordinator: you brief Claude there, and the coordinator starts threads for the work itself. You don't open a thread yourself, but you can open any of the project's threads to follow its work. When a step asks for a **fresh thread** (one that hasn't seen your conversation), begin your message in the main chat with `In a new thread that sees only this message:` and then paste the step's prompt. To give a thread a name, say so in the same message, for example `Call the thread Step 04 writer.` A name makes it easy to find again.
 - **ChatGPT:** click your `learn-ai-at-work` project in the sidebar, then start a new chat inside it. Rename a chat from the **…** beside it in the list.
 
 ### An ordinary chat, outside the project
@@ -273,39 +292,40 @@ Click the model menu under the message box; it shows the current model's name. T
 
 ### Memory
 
-- **Claude:** open **Settings** and find **Memory**. You can see what it holds, edit it and delete it.
+- **Claude:** open **Settings → Your Claude** and find **Memory**. You can see what it holds, edit it and delete it.
 - **ChatGPT:** open **Settings → Personalization → Memory**, then **Manage**.
 
 ### Skills and connectors
 
-- **Claude:** skills are under **Customize → Skills** (upload a skill's folder as a zip). Connectors are under **Settings → Connectors**.
+- **Claude:** skills and connectors are both under **Settings → Plugins**. To add a skill, upload its folder as a zip.
 - **ChatGPT:** connectors are under **Settings → Apps** (some plans call them connectors). Skills, where your plan has them, are in the same area.
 
 ### A scheduled task
 
 A scheduled task is a saved instruction that runs by itself at a set time.
 
-- **Claude:** the easiest way is to ask in your project thread: `Schedule this as a task that runs <when>, in this project, with this instruction: ...`. Claude sets it up and shows it to you to confirm. You can also open **Scheduled** in the sidebar and click **New task**. Each task has its instruction, its schedule and a **Run now** button. A task that runs on your computer needs the app open and the computer awake (Step 00, A7); a cloud task runs without it.
+- **Claude:** ask in your project's main chat for a scheduled task in the project: `Create a project task that runs <when>, with exactly the instructions below.`, followed by the instruction. A task made this way belongs to your project, so every run follows your project instructions. Confirm it yourself: you find it under **Scheduled** in the sidebar, and also in your project (click the **+** icon and select **Scheduled**). There you see its instruction, its schedule and a **Run now** button. Hourly is the shortest schedule it can have. The thread may offer instead to create the scheduled task on your computer, using the desktop app. Say no, and ask again for a task in your project. The task is started from the cloud, but in this project it works on your linked folder, so it needs your computer on and awake and the Claude desktop app open (Step 00, A7). To run while your computer is off, ask for the task in your cloud project instead, which you set up in step 5.
 - **ChatGPT:** ask in a chat, for example `Every Monday at 7:00, ...`, and ChatGPT offers to create a task. You see and pause your tasks from your profile menu → **Tasks**. Scheduled tasks may need a paid plan.
 
 To stop a scheduled task, open it in the same place and pause or delete it.
 
 ### A job that runs while your computer is off: a cloud session and its branch
 
-A project thread works on your computer, so it stops when your computer sleeps. For a long job that must run overnight with your computer off, you can start a **cloud session**: Claude works on Anthropic's computers, on your **GitHub fork**, not on your folder.
+Your `learn-ai-at-work` project works on the folder on your computer, so its work stops when your computer sleeps. For a long job that must run overnight with your computer off, the work runs in the cloud: Claude works on Anthropic's computers, on your **GitHub fork**, not on your folder. A job in the cloud sees only what you have pushed to your fork, so commit and push the files it needs first.
 
-1. In Claude Desktop, open the **Code** tab and start a new session. Under **Environment**, choose the cloud, and choose your `learn-ai-at-work` fork as the repository.
-2. Give it the step's prompt, and add: `Work on a new branch. Don't merge it.`
-3. Claude saves its changes on a **branch**: a separate line of changes in your repo, next to your own work on `main`. Nothing reaches `main` until you decide.
+- **Your cloud project.** In [step 5](../step-05-overnight-client-job/README.md) you make a second project, `learn-ai-at-work-cloud`, that works on your fork: you connect GitHub, install the Claude GitHub App on your fork, and give the project its own instructions. From then on, brief Claude in that project's main chat, or ask it there for a scheduled task, and add: `Commit your work to a new branch and push that branch. Don't push to main, don't merge, and don't open a pull request.`
+- **Without the new projects: a cloud session.** In Claude Desktop, open the **Code** tab and start a new session. Under **Environment**, choose the cloud, and choose your `learn-ai-at-work` fork as the repository. Give it the step's prompt, and add the same line.
+
+Either way, Claude saves its changes on a **branch**: a separate line of changes in your repo, next to your own work on `main`. Nothing reaches `main` until you decide.
 
 When it has finished, review the branch in GitHub Desktop:
 
-1. Click **Fetch origin**. Then click **Current Branch** at the top and choose the session's branch (its name usually starts with `claude/`).
+1. Click **Fetch origin**. Then click **Current Branch** at the top and choose the run's branch (its name usually starts with `claude/`).
 2. Open **History** and read what each of its commits changed, file by file. Check the work exactly as the step's **Check it** section says.
-3. To keep it, click **Current Branch**, choose **main**, then choose **Branch → Merge into Current Branch…**, pick the session's branch and click **Merge**. Then click **Push origin**.
-4. If it isn't right, don't merge it. Stay on **main**, and either fix it in a project thread or delete the branch (**Branch → Delete…**).
+3. To keep it, commit any corrections you made on the branch. Then click **Current Branch**, choose **main**, then choose **Branch → Merge into Current Branch…**, pick the run's branch and click the merge button. Then click **Push origin**.
+4. If it isn't right, don't merge it. Switch back to **main**, and either ask for a new run or delete the branch (**Branch → Delete…**).
 
-Cloud sessions need a paid plan, and the book explains what they can and can't reach in [The Code tab](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/claude-code-tab/). ChatGPT's equivalent is a task in **Work** that runs in the cloud; you attach the files and download what it makes.
+Work in the cloud needs a paid plan, and the book explains what it can and can't reach in [The Code tab](https://agentfactory.panaversity.org/claude-and-chatgpt-2/tour/claude-code-tab/). ChatGPT's equivalent is a task in **Work** that runs in the cloud; you attach the files and download what it makes.
 
 ## What you will make
 
@@ -317,7 +337,7 @@ Cloud sessions need a paid plan, and the book explains what they can and can't r
 Step 00 isn't graded and has no form entry. Before you start Step 01, make sure that:
 
 - [ ] Your fork exists and is cloned to your computer with GitHub Desktop
-- [ ] Your Claude project has your folder, your fork, and instructions that say never to commit or push
+- [ ] Your Claude project has your folder linked, and instructions that say never to commit or push
 - [ ] You passed all seven checks, or read the pages for the ones you didn't and passed them on a second try
 - [ ] **[Reflection](../docs/take-charge-of-your-own-learning.md#after-each-step-reflect):** `NOTES.md` ends with three lines in your own words: what you learned, what was hard and how you got past it, and what you will learn next on your own
 - [ ] `step-00-readiness-check/NOTES.md` is committed, tagged `step-00-done` and pushed to your fork
