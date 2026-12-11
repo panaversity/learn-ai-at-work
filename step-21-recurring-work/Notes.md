@@ -20,3 +20,9 @@ Write two job sheets in step-21-recurring-work/work/jobs/, following chapter 9.2
 For each job: the trigger, the inputs (the brief, the KSoR concepts, and the case file it reads first: work/case-file.md), what it may do (from the Authority Envelope), what it writes back to the case file, who checks the result and by when, and how a failure shows (it must never fail silently). Also create work/case-file.md with what we know today: last week's unallocated payments, Riverside's confirmed payment from step 7, and the disputed INV-4199. Never commit or push.
 
 -----
+
+Create a project task that runs every Monday at 7:00, with exactly the instructions below.
+
+Read step-21-recurring-work/work/jobs/monday-report.md first, and do that job exactly as it is written, as of Monday 2 November 2026. Save the result in step-21-recurring-work/work/runs/monday-report/ and write back to the case file as the job sheet says. Then commit your work to a new branch and push that branch. Don't push to main, don't merge, and don't open a pull request.
+
+Use [https://github.com/samra82/learn-ai-at-work/](https://github.com/samra82/learn-ai-at-work/) githum repo and *Cloud run only.*
