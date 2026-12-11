@@ -10,6 +10,10 @@ Run one piece of Copperleaf's work through the rhythm every delegated job follow
 
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
 
+> 🎯 **The AI skill in this step:** running a delegated job through its rhythm: you set the first 10 percent and review the final 10, the worker does the middle 80, and you name the failure a weak run shows. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-02-three-deliverables/work/claude/figures.csv`. If your step 02 figures didn't pass their checks, use the checked copy in [`step-03-behind-the-screen/start/figures.csv`](../step-03-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
+
 ## Learn first
 
 Read these in [The AI Agent Factory](https://agentfactory.panaversity.org/) before you start:
@@ -107,7 +111,7 @@ Don't interrupt unless it is about to break a limit. If you do interrupt, note w
 Update step-15-operating-rhythm/work/role-contract.md to Draft 2: add the reminder run's review checks under Evaluations, add the weekly reminder run under Triggers with "drafts only, nothing sent", and add a Change log line: today's date, approved by Rosa (pending), "Draft 2: review checks and the weekly reminder run, from step 15". Change nothing else.
 ```
 
-**7. The proof: the same one line.** In your project (which has your instructions and the contract), ask for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and give it only `Do this week's reminders.` again, attaching nothing. Compare the result with `one-line-run.md` in `NOTES.md`. What did the project's setup supply that the one line couldn't?
+**7. The proof: the same one line.** In your project (which has your instructions and the contract), ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) and give it only `Do this week's reminders.` again, attaching nothing. Compare the result with `one-line-run.md` in `NOTES.md`. What did the project's setup supply that the one line couldn't?
 
 ## Optional: repeat it in ChatGPT
 
