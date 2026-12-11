@@ -29,3 +29,10 @@ Step 7 records that Ben called Riverside Deli on 2 November 2026 and confirmed t
 ## Run history
 
 Append each Monday report and payment-file check here with its date, output path, what was checked, items still open, and the named reviewer. Keep prior entries; do not mark a matter resolved without the confirming record and authorized person's decision.
+
+### 2026-11-02 — Monday report run stopped
+
+- **Output path:** `step-21-recurring-work/work/runs/monday-report/2026-11-02/` (`run-status.md` and `needs-a-person.md` only; aged report files were not created).
+- **Counts and totals:** No aged-invoice counts, balances, aging totals, hold candidates, or final-notice candidates calculated. The required confirmed-allocation file `step-07-month-end-setup/work/month-end/corrections.csv` is missing, so PAY-9037 cannot be treated as allocated from the case-file note alone.
+- **Items needing a person:** Ben must verify/restore the approved PAY-9037 allocation record. Rosa must review the stage-1 STOP and explicitly reply `Go on to stages 2 and 3.` before aging work proceeds. Neither was marked resolved.
+- **Reviewer:** Rosa is the required reviewer; no direct alert was sent. The blocked status is recorded in the run folder for Ben and Rosa.
