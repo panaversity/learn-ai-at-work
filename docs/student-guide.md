@@ -9,7 +9,7 @@ This guide is for students who take the bootcamp [Put AI Workers to Work](../REA
 
 Many AI courses teach people how to prompt. This bootcamp teaches you how to **delegate, manage, verify and govern** AI-enabled work: hand an AI a whole job, check what comes back against the facts, keep it inside its limits, and sign only what you have checked. That is a far more valuable skill over a working life than any prompt, and it is exactly what the exam's scenarios test.
 
-The exam practice is still extensive. Every step from 1 to 27 ends with **10 to 17 scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 344 in all, each with an explanation of why every wrong choice is wrong. Class 13 adds the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
+The exam practice is still extensive. Every step from 1 to 27 ends with **10 to 17 scenario-based multiple-choice questions** in the CCAO-F 1.1 style, 345 in all, each with an explanation of why every wrong choice is wrong. Class 13 adds the book's sample exams and the bootcamp's two full 70-question mocks. You prepare for the exam by doing the work, and the questions show you whether you can.
 
 **Which exam?** PCAO-F is Panaversity's certification for this material. Anthropic's CCAO-F is currently open only to people who work at an organization in its Claude Partner Network, so many students book PCAO-F; class 13 explains both.
 
@@ -191,7 +191,7 @@ Your work stays in your own fork. Never open a pull request to the bootcamp's re
 | 5 | 08, 09, 10 | 9 to 12 hours |
 | 6 | 11, 12 | 9 to 12 hours |
 | 7 | 13, 14 | 10 to 13 hours |
-| 8 | 15, 16 | 10 to 13 hours |
+| 8 | 15, 16 | 11 to 14 hours |
 | 9 | 17, 18 | 11 to 15 hours |
 | 10 | 19, 20 | 13 to 17 hours |
 | 11 | 21, 22, 23 | 20 to 26 hours |
@@ -284,7 +284,7 @@ The CCAO-F 1.1 exam spreads its questions over six domains:
 | 5. Configuration and knowledge management | 15% |
 | 6. Responsible use, data protection and governance | 17% |
 
-**Every step has practice questions: do them at home.** Steps 1 to 27 each end with 10 to 17 scenario questions in this style, 344 in all, enough to cover what the step teaches. After finishing a step's work, answer them all on your own, without AI, in about two minutes each. Then open the answers at the end of the section. Each answer says why every wrong choice is wrong, which exam domain it tests, and which book section to re-read for a miss. The practice questions aren't graded, but they are the cheapest way to build exam speed. They sit beside the book's Check yourself round, which is graded.
+**Every step has practice questions: do them at home.** Steps 1 to 27 each end with 10 to 17 scenario questions in this style, 345 in all, enough to cover what the step teaches. After finishing a step's work, answer them all on your own, without AI, in about two minutes each. Then open the answers at the end of the section. Each answer says why every wrong choice is wrong, which exam domain it tests, and which book section to re-read for a miss. The practice questions aren't graded, but they are the cheapest way to build exam speed. They sit beside the book's Check yourself round, which is graded.
 
 **In class,** the instructor works through a few of the harder homework questions with the class, and you argue them out in pairs before the answer is shown. The timed sittings come later: the Basic Concepts sample exam in class 6, then in class 13 the full sample exam and the bootcamp's two 70-question mocks, Mock A and Mock B.
 
@@ -435,7 +435,7 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 
 **Deliverables:** `brief.md`, your `learn-ai-at-work-cloud` project, `statement-pack/` and `morning-check.md` (step 5); `channel-map.md`, `who-can-send.md`, the reminder-drafting `SKILL.md`, `skill-test.md` and `skill-approval.md` (step 6); the `month-end/` setup with its October report and skill, and `test-and-approval.md` (step 7); the Milestone 1 defence recording.
 
-**Description:** You write the brief, set up a cloud project on your fork, test its lock and schedule the overnight statement job before you leave; at home you review the run's branch, check every statement and reminder, get a second opinion, and merge it. In class you map who can cause a send, test Ben's skill with and without it, and approve it by name. You build the month-end setup, run it for October and test it by its results. The class ends with defence rehearsals in pairs; you record the defence at home in one take.
+**Description:** You write the brief, set up a cloud project on your fork, test its lock and schedule the overnight statement job before you leave; at home you review the run's branch, check every statement and reminder, get a second opinion, and merge it. In class you map who can cause a send, write a skill description that loads at the right time, test Ben's skill with and without it (and on a task it is not for), and approve it by name. You build the month-end setup, run it for October and test it by its results. The class ends with defence rehearsals in pairs; you record the defence at home in one take.
 
 **In class:** step 5's brief, cloud project and lock; all of step 6; step 7's setup and the October run; defence rehearsal. Everything done so far is committed and pushed before you leave; the overnight run is scheduled last, in your cloud project, so it runs with your laptop off.
 
@@ -554,9 +554,9 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 - name a worker's parts (what it knows, remembers, tracks and acts through)
 - decide what a company rents and what it must own, with a reason
 
-**Deliverables:** `one-line-run.md`, `first-10.md`, `rhythm-run/` and `final-10.md` (step 15); `architecture.md` and `move-test.md` (step 16); drafts 2 and 3 of `role-contract.md`; the Milestone 3 defence recording.
+**Deliverables:** `one-line-run.md`, `first-10.md`, `rhythm-run/`, `final-10.md` and `split-plan.md` (step 15); `architecture.md` and `move-test.md` (step 16); drafts 2 and 3 of `role-contract.md`; the Milestone 3 defence recording.
 
-**Description:** You see why Ben's one-line request fails, then run the same job properly: the first 10 percent of setup, the 80 percent of work, the final 10 percent of checking. In step 16 you map channels and runtime, what the worker knows (KSoR), what it remembers, where the work stands (SSoR) and the door it acts through (DSoR), then run the move test and write Amira's answer. The class ends with defence rehearsals in pairs. The checking you learn: the final 10 percent is where the person signs off.
+**Description:** You see why Ben's one-line request fails, then run the same job properly: the first 10 percent of setup, the 80 percent of work, the final 10 percent of checking. Then the coordinator proposes how to split Rosa's Monday into parallel threads, and you check its plan before anything starts. In step 16 you map channels and runtime, what the worker knows (KSoR), what it remembers, where the work stands (SSoR) and the door it acts through (DSoR), then run the move test and write Amira's answer. The class ends with defence rehearsals in pairs. The checking you learn: the final 10 percent is where the person signs off.
 
 **In class:** all of step 15; step 16 instructions 1 to 7; defence rehearsal.
 
@@ -648,7 +648,7 @@ Step 00's [Finding things in the apps](../step-00-readiness-check/README.md#find
 
 **Deliverables:** `delegation-map.md`, `jobs/`, `runs/`, `initiative.md`, `note-for-the-team.md` and `get-paid-faster-plan.md` (step 21); `governance-record.md`, `de-identified/customers-for-analysis.csv`, `de-identify-check.md`, `ai-policy-for-the-bank.md` and `settings-check.md` (step 22); `incident.md`, `rerun/` and `transfer/` (step 23); the completed `role-contract.md`; the Milestone 5 defence recording.
 
-**Description:** This is the biggest class, so most of it is finished at home. You now write your own prompts from a goal and its checks, then compare with the example kept folded away. You set up the scheduled Monday report and the triggered payment check in your cloud project, each with its checks written and pushed first, and review each run's branch before you merge it. In step 22 you rate six proposed uses, prepare customer data for analysis in line with a policy, plan the first hour after bank details are pasted into a chat by mistake, and write the policy for the bank. In step 23 you hold a failed run, read its record before changing anything, fix one thing, rerun and check. Then you try the same method on a job from another field, with made-up data. The class ends with defence rehearsals in pairs. The checking you learn: read the record before you change anything, and fix the cheapest cause first.
+**Description:** This is the biggest class, so most of it is finished at home. You now write your own prompts from a goal and its checks, then compare with the example kept folded away. You set up the scheduled Monday report and the triggered payment check in your cloud project, each with its checks written and pushed first, and review each run's branch before you merge it. In step 22 you rate six proposed uses, prepare customer data for analysis in line with a policy, plan the first hour after bank details are pasted into a chat by mistake, and write the policy for the bank. In step 23 you hold a failed run, read its record before changing anything, fix one thing, rerun and check. Then you try the same method on a job from another field, with made-up data: this transfer challenge is required. The class ends with defence rehearsals in pairs. The checking you learn: read the record before you change anything, and fix the cheapest cause first.
 
 **In class:** step 21 instructions 1 to 6, step 22 instructions 1 to 6, and step 23 instructions 1 to 6.
 
