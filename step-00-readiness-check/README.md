@@ -6,6 +6,8 @@ Haven't tried AI yet? Do the README's [first 15 minutes with AI](../README.md#st
 
 > 🍃 **Copperleaf's ask:** Copperleaf gives every new member of the finance team a day to set up their laptop and accounts before handing over real work. This step is that day.
 
+> 🎓 **Semester edition, class 1.** In class, with your instructor: Part A (set up) and check 7 (meet your coordinator). At home, before class 2: the other six checks, Part C, and the reading for any check you don't pass. Then start step 01 in class 1 as well ([how the semester edition works](../docs/semester-edition.md)).
+
 ## How it works
 
 Do these four parts in order. Take your time: there is no rush, and nothing you do here can break anything.

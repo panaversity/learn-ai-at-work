@@ -10,6 +10,14 @@ Work the way Nisha does in the book's first case. Claude drafts a Copperleaf mem
 
 > ⭐ **Core path: about 2 to 3 hours.** Every instruction in this step is core: on the [core path](../README.md#the-core-path-and-the-full-route), skip only the optional ChatGPT part. Read [Steps 4 to 6: a second opinion and the human check](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-1-nishas-ai-team/steps-4-to-6-a-second-opinion-and-the-human-check/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, read it all.
 
+> 🎓 **Semester edition, class 4 (second half).** In class: instructions 1 to 4 and the first improvement round. At home: any further rounds (three at most), the second opinion, the human check in [Check it](#check-it) with its fact-check list, the bank's PDF copy, the must-read lesson, the Check yourself round, the practice questions and your reflection ([how the semester edition works](../docs/semester-edition.md)).
+>
+> Start your notes from this step's template. In your project's main chat, paste:
+>
+> ```text
+> Copy step-06-second-opinion/start/notes-template.md to step-06-second-opinion/NOTES.md. Change nothing else. Never commit or push.
+> ```
+
 > 🎯 **The AI skill in this step:** improving a piece of writing with AI in graded rounds (the Dr. Gilsdorf method), getting a second opinion from an AI that never saw the work, and doing the human check that always comes last. Copperleaf is only the material. The facts below are all the receivables knowledge this step needs.
 >
 > **Facts for this step**

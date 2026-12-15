@@ -361,6 +361,12 @@ Every step has a **core**: the whole job, its checks, the commit, one must-read 
 
 The core path and the fast track below work together: the fast track lets you skip reading you already know, the core path cuts the extensions and reads one lesson a step, then only what its Check yourself round shows you missed.
 
+### The semester edition
+
+If you take this bootcamp in a class that meets for **45 hours** (fifteen classes of 3 hours), follow the [semester edition](docs/semester-edition.md). It is the core path arranged for a class: in class you do each step's job and check it; at home you read the must-read lesson, do the Check yourself round, answer every practice question and reflect, about 3 hours a week. After you have checked figures by hand in steps 3 and 4, later steps check by method: a fresh thread lays every figure beside its source in a trace sheet and recounts it, and you check that recount, work out two rows yourself and settle every difference. It is being piloted: classes 1 to 5 (Step 00 to step 07) carry a `> 🎓` note saying what is done in class and at home, and later classes follow the core path until their steps get the same notes. It passes the same way as the core path. Write `Semester edition` at the top of each step's `NOTES.md`.
+
+On every route, steps 1 to 7 have a `start/notes-template.md` with every heading your `NOTES.md` needs, and some have a check table to start `work/` from, so you fill in what you found instead of designing the page.
+
 ### Fast track for experienced professionals
 
 If you already use an AI app in your work every week, and you pass all seven checks in [Step 00](step-00-readiness-check/) at the first try, you may take the fast track. It changes how much you read, not what you build or how you are graded:

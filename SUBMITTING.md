@@ -40,6 +40,8 @@ We recommend doing all the work in Claude. Every step ends with an optional part
 
 Instructions marked ➕ in a step are extensions. On the [core path](README.md#the-core-path-and-the-full-route) you may skip them, read the step's must-read lesson (named in its ⭐ note) and the sections behind your Check yourself misses rather than every lesson, and answer every practice question, as on the full route: checklist items that belong only to a ➕ instruction don't apply, and skipping them costs no points. Write `Core path` at the top of that step's `NOTES.md`. Every other instruction, check and defence is required on both routes.
 
+The [semester edition](docs/semester-edition.md) passes the same way as the core path. Where a step's `> 🎓` note says an item works differently on the semester edition (for example, in step 07 the trace sheet from a fresh thread is the second opinion, so `work/chatgpt-review.md` doesn't apply), the grader follows the note. Write `Semester edition` at the top of that step's `NOTES.md`.
+
 ## 8. Submit the step
 
 **📝 Submission form: `TODO: FORM LINK (the bootcamp team will add it here)`**

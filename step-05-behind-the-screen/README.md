@@ -10,6 +10,14 @@ Learn what happens while the AI works, then set up a safe desk for Copperleaf's 
 
 > ⭐ **Core path: about 2 to 3 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (2), and do everything else. Read [Staying safe: a locked office and a second signature](https://agentfactory.panaversity.org/claude-and-chatgpt-2/behind-the-screen/staying-safe-a-locked-office-and-a-second-signature/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
 
+> 🎓 **Semester edition, class 4 (first half).** In class: instructions 1, 3 and 4, then ask for the scheduled task (instruction 7) at once, so its first run lands during class; do instructions 5 and 6 while you wait, and instruction 8 when it has run. If it hasn't run by the end of class, keep your computer awake and Claude Desktop open at home until it has, then do instruction 8 there. At home: the checks you didn't finish, the must-read lesson, the Check yourself round, the practice questions and your reflection ([how the semester edition works](../docs/semester-edition.md)).
+>
+> Start your notes from this step's template. In your project's main chat, paste:
+>
+> ```text
+> Copy step-05-behind-the-screen/start/notes-template.md to step-05-behind-the-screen/NOTES.md, and step-05-behind-the-screen/start/run-check-template.md to step-05-behind-the-screen/work/run-check.md. Change nothing else. Never commit or push.
+> ```
+
 > 🆓 **On the free route:** run the reminder-list instruction by hand in an ordinary chat at the time you would have scheduled it, save it as `work/reminder-list-run-1.md` with **simulated** in its first line, and write in `NOTES.md` what a real scheduled run would and wouldn't remember. The desk-sheet and lock-test parts work as written.
 
 > 🎯 **The AI skill in this step:** deciding where AI work runs, what it may reach and who signs, testing those limits, and scheduling a job that runs while you are away. Copperleaf is only the material. The facts below are all the receivables knowledge this step needs.

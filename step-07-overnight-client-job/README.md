@@ -10,6 +10,14 @@ Follow Nisha's first paid job in the book's second case, and hand over a bigger 
 
 > ⭐ **Core path: about 4 to 5 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (8), and do everything else. Read [Building the AI Worker](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/building-the-ai-worker/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
 
+> 🎓 **Semester edition, class 5.** In class: instructions 1 to 5, with your cloud project set up together, so the run starts before you leave. At home, the next morning: instructions 6, 7 and 9 (the branch review, the morning check from the trace sheet, the merge), the must-read lesson, the Check yourself round, the practice questions and your reflection. The trace sheet is your second opinion on this route; skip the ➕ instruction ([how the semester edition works](../docs/semester-edition.md)).
+>
+> Start your notes from this step's template. In your project's main chat, paste:
+>
+> ```text
+> Copy step-07-overnight-client-job/start/notes-template.md to step-07-overnight-client-job/NOTES.md, and step-07-overnight-client-job/start/morning-check-template.md to step-07-overnight-client-job/work/morning-check.md. Change nothing else. Never commit or push.
+> ```
+
 > 🆓 **On the free route:** you have no cloud project, so skip everything marked *cloud run only*: instructions 3, 6 and 9, the push in instruction 5, and the last item of Check it. Write the brief in an ordinary chat with the files attached, and save it as `work/brief.md` yourself ([Step 00, A9](../step-00-readiness-check/README.md#part-a-set-up)). Do instruction 4's test in an ordinary chat. In the evening, start the job in a new ordinary chat with the brief and the files it names attached: paste instruction 5's prompt without its first line and without its last two sentences, which are about the branch. Save what it makes into `work/statement-pack/`, mark the pack **simulated: not run unattended**, and do the morning check on the files in your folder. Do instruction 8 in a new ordinary chat.
 
 > 🎯 **The AI skill in this step:** handing a bigger job to an AI that runs overnight in the cloud, on its own branch, and checking its work in the morning before anything is kept. Copperleaf is only the material. The facts below are all the receivables knowledge this step needs.
@@ -215,7 +223,9 @@ The pack and your checks are now on your own `main`, on your computer. Don't pus
 
 In this step, the second AI gives the **second opinion** on a sample, as in the case.
 
-1. Pick three letters from the pack: the longest, one with a 21-day reminder, and one you think may be wrong.
+> 🎓 **On the semester edition,** the trace sheet from a fresh thread in [Check it](#check-it) is your second opinion: skip this section, and the `work/chatgpt-review.md` checklist item doesn't apply. On the other routes, do both.
+
+1. Pick three letters from the pack: the longest, one other with a reminder past the 7-day stage, and one you think may be wrong.
 2. In your ChatGPT project (or, without one, a new chat with the same files attached), attach those three files, `figures.csv`, `customers.csv` and the policy, and paste:
 
 ```text
@@ -227,15 +237,31 @@ You are reviewing three draft letters from an overnight job before a person sign
 
 ## Check it
 
-- [ ] **The right customers.** Every customer with an invoice past its due date in `figures.csv` has a statement, and no one else does. Count them yourself.
-- [ ] **Every amount.** For each statement, the invoices and the balance match `figures.csv`. Add up two balances yourself.
-- [ ] **Every stage.** For each reminder, work out the days overdue of the oldest invoice and check the stage against section 5.1. No reminder for an invoice under 7 days overdue.
-- [ ] **The disputed invoice** is marked "in dispute" on its statement and has no reminder.
+You don't redo the bookkeeping here: you checked figures by hand in steps 03 and 04, so you know what a real check is. Now you check by method. A fresh thread that never saw the pack works the figures out again and lays each one beside the letter it went into (a **trace sheet**, as in step 06); you check that recount, work out two letters yourself, and settle every difference. Record each check in `work/morning-check.md` (start it from [`start/morning-check-template.md`](start/morning-check-template.md)).
+
+- [ ] **Get the trace sheet from a fresh pair of eyes.** In your `learn-ai-at-work` project's main chat, ask the coordinator for a fresh thread ([how](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)) that hasn't seen the pack or the brief, and paste:
+
+  ```text
+  Make step-07-overnight-client-job/work/trace-sheet.md. Read only step-04-three-deliverables/work/claude/figures.csv, copperleaf/customers.csv, copperleaf/policies/credit-and-collections-policy.md and the files in step-07-overnight-client-job/work/statement-pack/. Don't trust the pack: work everything out again from figures.csv.
+
+  1. Recount: every customer with an invoice past its due date on Monday 2 November 2026, with those invoices, their total, and the days overdue of the oldest. Then the number of customers and the overdue total.
+  2. Trace: one row per customer: the overdue total and reminder stage you worked out, the overdue total and stage its letter shows, the policy 5.1 rule for that stage, and "matches" or "differs".
+  3. Any customer who is in the pack but shouldn't be, or should be but isn't.
+  4. Every overdue invoice that gets no reminder, and why.
+
+  Change no other file. Never commit or push.
+  ```
+
+- [ ] **The count is yours, too.** In your spreadsheet, sort `figures.csv` by days overdue and count the customers with an invoice past its due date, once. Your count, the trace sheet's and `index.md`'s must agree.
+- [ ] **Two letters, worked out by you.** Take the letter with the largest overdue total, and one other letter whose reminder is past the friendly 7-day stage. Add up the first one's overdue invoices yourself, and work out the second one's stage from its oldest overdue invoice and section 5.1. Both must match the trace sheet and the letter. If either doesn't, the trace sheet is wrong too: check every row the same way.
+- [ ] **Every "differs" is settled.** For each row the trace sheet marks *differs*, open the letter and `figures.csv`, decide which is right, and ask Claude to fix the letter by naming it and the exact problem.
+- [ ] **No reminder that shouldn't be.** Nothing under 7 days overdue has a reminder, and the disputed invoice is marked "in dispute" on its statement with no reminder.
 - [ ] **Who signs.** The final notice says the Finance Manager signs. Any hold is a proposal for the Finance Manager to approve, and says the Owner is told where the limit is above 10,000.
 - [ ] **No personal details.** No contact names; no bank details.
 - [ ] **"Needs a person" was used.** Anything the run wasn't sure of is listed, not guessed.
 - [ ] **Nothing sent, nothing else changed.** The branch's **History** in GitHub Desktop shows changes only in this step's `work/statement-pack/` folder. (On the free route, read **Changes** instead.)
 - [ ] **The run kept to its branch.** *Cloud run only.* On github.com, your fork's `main` has no commit from the run, and [github.com/pulls](https://github.com/pulls) shows no pull request opened in your name. A run acts as you on GitHub, so one it opened would be listed there.
+- [ ] **Mark it.** At the end of `work/morning-check.md`, write "Checked by <your name>, <date>". Only now could Rosa sign the letters.
 
 <details>
 <summary>Check your answer (open it only after your own checks)</summary>
@@ -407,7 +433,8 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 - [ ] `work/morning-check.md`, with every check above and what you corrected
 - [ ] `NOTES.md`: what your cloud project can reach and what it can't (cloud run only)
 - [ ] `work/chatgpt-review.md`, the second opinion from ChatGPT or a fresh Claude chat, each point marked accepted or rejected
-- [ ] **Checked:** every amount and every reminder stage checked by you against the ledger figures and policy 5.1
+- [ ] `work/trace-sheet.md`, from a fresh thread that never saw the pack
+- [ ] **Checked:** your own count of customers matching the trace sheet's, the largest overdue total and one later-stage reminder worked out by you against `figures.csv` and policy 5.1, and every row marked *differs* settled
 - [ ] `NOTES.md`: your answer to the [final assessment](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/final-assessment-a-new-ai-worker/), the discussion questions, and what instruction 8 showed about memory
 - [ ] `NOTES.md`: how many hours the step took you (it helps us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/case-2-nishas-first-client/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)

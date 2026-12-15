@@ -12,6 +12,14 @@ Steps 1 and 2 showed you why an AI's answer must be checked and how to read the 
 
 > ⭐ **Core path: about 1 to 2 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instructions marked ➕ (5 and 5a), and do everything else. Read [One job, start to finish](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/one-job/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
 
+> 🎓 **Semester edition, class 2.** In class: instructions 1 to 4 and 6 to 10, and every check in [Check it](#check-it) by hand: this is one of the three places you check everything yourself. At home: Copperleaf's case questions, the must-read lesson, the Check yourself round, the practice questions and your reflection ([how the semester edition works](../docs/semester-edition.md)).
+>
+> Start your notes from this step's template. In your project's main chat, paste:
+>
+> ```text
+> Copy step-03-first-whole-job/start/notes-template.md to step-03-first-whole-job/NOTES.md, and step-03-first-whole-job/start/my-checks-template.md to step-03-first-whole-job/work/my-checks.md. Change nothing else. Never commit or push.
+> ```
+
 > 🎯 **The AI skill in this step:** handing an AI a whole job in one brief, through your project's coordinator, and checking what comes back by its evidence, not by how sure it sounds. Copperleaf is only the material you practise on. The facts below are all the receivables knowledge this step needs, so you don't have to dig through the files for them.
 >
 > **Facts for this step**

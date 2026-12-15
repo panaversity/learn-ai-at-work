@@ -12,6 +12,14 @@ Learn the simple language AI reads and writes. You turn Copperleaf's long credit
 
 > 🚀 **On the fast track?** Do the Check yourself round first. If you score 80 percent or better in every domain, do only instructions 1, 4, 5 and 7, and write `Fast track` and your scores at the top of `NOTES.md` ([how the fast track works](../README.md#fast-track-for-experienced-professionals)).
 
+> 🎓 **Semester edition, class 2 (first hour).** In class: instructions 1, 2 and 4 to 7. At home: the must-read lesson, the Check yourself round, the practice questions and your reflection ([how the semester edition works](../docs/semester-edition.md)).
+>
+> Start your notes from this step's template. In your project's main chat, paste:
+>
+> ```text
+> Copy step-02-markdown/start/notes-template.md to step-02-markdown/NOTES.md. Change nothing else. Never commit or push.
+> ```
+
 > 🎯 **The AI skill in this step:** reading and writing Markdown, the plain format AI reads and writes best, and checking an AI summary rule by rule against its source. Copperleaf is only the material you practise on.
 
 ## Learn first

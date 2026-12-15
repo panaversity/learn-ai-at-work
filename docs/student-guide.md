@@ -226,6 +226,8 @@ Class 11 carries the most work. Class 1 has the least, but the most new things f
 
 **Classes are not weeks.** The 13 classes are units of work, not a timetable. A class can take one meeting or more, and your class can spread the bootcamp over as many weeks as it needs.
 
+**A 45-hour semester?** If your class meets for 45 hours, it may follow the [semester edition](semester-edition.md) instead of the table above: fifteen classes of 3 hours, with each step's job and its checks done in class and the reading, Check yourself rounds, practice questions and reflection done at home, about 3 hours a week. It is being piloted, so far for classes 1 to 5 (Step 00 to step 07); your instructor will say which plan your class follows.
+
 ### Free account or Claude Pro
 
 You can use a free Claude account. The $20 a month Claude Pro plan is needed only where a class says so, for features the free plan lacks: a project that works on your own folder, scheduled runs, skills, connectors and cloud sessions.

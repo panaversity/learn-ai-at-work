@@ -10,6 +10,14 @@ Turn one piece of receivables work into the three things a business actually use
 
 > ⭐ **Core path: about 2 to 3 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instructions marked ➕ (5a, 6a, 7a, 10 and 11), and do everything else. Read [One job, three deliverables](https://agentfactory.panaversity.org/claude-and-chatgpt-2/build-something/one-job-three-deliverables/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
 
+> 🎓 **Semester edition, class 3.** In class: instructions 1 to 9 and the checks in [Check it](#check-it), with the total and one age worked out by hand: the last time you add up the figures yourself before checking by method. At home: any check you didn't finish, the must-read lesson, the Check yourself round, the practice questions and your reflection ([how the semester edition works](../docs/semester-edition.md)).
+>
+> Start your notes from this step's template. In your project's main chat, paste:
+>
+> ```text
+> Copy step-04-three-deliverables/start/notes-template.md to step-04-three-deliverables/NOTES.md, and step-04-three-deliverables/start/my-checks-template.md to step-04-three-deliverables/work/my-checks.md. Change nothing else. Never commit or push.
+> ```
+
 > 🎯 **The AI skill in this step:** turning one set of checked figures into the three things a business uses (a sheet, a doc and slides) as live Claude artifacts, improving them together with Claude, and keeping all three in agreement. Copperleaf is only the material. The facts below are all the receivables knowledge this step needs.
 >
 > **Facts for this step**

@@ -14,6 +14,14 @@ This is your first step after setup, and it comes first on purpose: every later 
 
 > 🚀 **On the fast track?** Do the Check yourself round first. If you score 80 percent or better in every domain, do only instructions 1, 7, 10 and 11, and write `Fast track` and your scores at the top of `NOTES.md` ([how the fast track works](../README.md#fast-track-for-experienced-professionals)).
 
+> 🎓 **Semester edition, class 1.** In class: instructions 1, 2 and 4 to 7. At home: instructions 9 to 11, the must-read lesson, the Check yourself round, the practice questions and your reflection. Skip the ➕ instructions ([how the semester edition works](../docs/semester-edition.md)).
+>
+> Start your notes from this step's template. In your project's main chat, paste:
+>
+> ```text
+> Copy step-01-what-ai-actually-is/start/notes-template.md to step-01-what-ai-actually-is/NOTES.md. Change nothing else. Never commit or push.
+> ```
+
 > 🎯 **The AI skill in this step:** knowing where an AI's answer comes from (its training, your files or the web), why it can sound right and be wrong, why it remembers nothing between chats, and choosing a model for a job. Copperleaf is only the material you practise on.
 
 ## Learn first
