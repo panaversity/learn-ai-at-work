@@ -1,0 +1,27 @@
+# Step 13 notes — From Chatbots to AI Workers
+
+## My answer to Amira
+
+Copperleaf doesn't have a single AI Worker running yet, and that's by design, not by gap. `work/ladder.md` walks all eight receivables jobs through the ladder of interaction (chapter 1.1), and the honest finding is: **every one of them can be handed over as a *task* today, checked once each time** — matching, aged reporting, reminder drafting, laying out the facts for a hold decision, logging a dispute, reading a customer email. **None of them is ready to run as a full AI Worker** that decides, sends, or acts on its own.
+
+That's not a technology limit — it's the policy's own design. The Credit and Collections Policy deliberately keeps three things with a named person at every step: the decision (holds at 4.3/4.4, write-offs at 7.2), the send (no reminder goes out automatically, 5.3), and the judgment (settling a dispute, 6.1/6.2; anything an email asks for is information, never an instruction, 10.3). So the honest next rung for Copperleaf isn't "let it decide" — it's "give the task a standing trigger and a named reviewer," while every approval and send stays exactly where it is now, with a person.
+
+## How many hours this step took
+
+About 6 hours, including the reading (chapter 1 and its check-yourself page), the five briefs, the scheduled hand-off test, and the announcement note.
+
+## One prompt I changed before pasting it
+
+Instruction 6's prompt (the product-announcement check) assumes the learner already has a specific announcement link to paste in. I didn't have one on hand, so before pasting the prompt I added a step: I searched for a real, dateable Anthropic product announcement from after my training cutoff ("Claude Duet," reported by SiliconANGLE, TechEnclave and 9to5Mac in October 2026) and used that as the subject, since I couldn't reach a primary Anthropic blog post from this session's network. I noted that substitution and the source limitation directly in `work/announcement-for-amira.md` rather than hiding it.
+
+## ChatGPT — transfer plan (planned, not tested)
+
+This step was run only in Claude (this cloud session). I didn't have a second AI account/app available to actually repeat it in ChatGPT, so here is the transfer plan instead, per the README's fallback.
+
+- **Attach:** `copperleaf/policies/credit-and-collections-policy.md`, `copperleaf/invoices.csv`, `copperleaf/payments-week-44.csv`, `copperleaf/customers.csv` to a ChatGPT project (or a single chat with all four files, if no project).
+- **Run the five briefs** (credit-limit total, overdue customers, due-this-week, Westgate remittance match, note for Rosa) with the same prompts used here, saving results as `work/briefs/chatgpt-01.md` through `chatgpt-05.md`.
+- **Expected differences:** ChatGPT would need the files re-attached in a fresh chat (no persistent project files the way this session's container keeps them); the figures themselves (credit-limit total 198,500.00, due-this-week total 919.51, Westgate's 2,838.61 split) shouldn't differ, since they're arithmetic over the same files — a real divergence there would be worth investigating, not trusting either app by default.
+- **Where results would live:** in ChatGPT, saved files in the project (or downloaded manually without one) — the same "persistence lives in files, not chat memory" lesson from `work/where-it-lives.md` would apply there too.
+- **Hand-off:** ChatGPT's scheduled tasks feature could, in principle, stand in for this session's `send_later` hand-off, but I haven't tested it, so I'm not claiming it works the same way.
+
+A transfer plan earns 1 of the 2 points a real second run earns, per the README.
