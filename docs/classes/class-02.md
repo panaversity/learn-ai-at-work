@@ -137,12 +137,26 @@ Use the work-checker skill: first its self-test, then the total of the amount co
 
 Open `checker-payments.md`. Its first lines name the file it read; its **Rows in the file** and **Sum of `amount`** are the count and total. Same as Claude's? Log it, for example `Log: Control totals. The checker: [count] payments, [total], no duplicates. Claude said the same.` These are your **control totals** for the rest of the step.
 
+<details>
+<summary>The work-checker skill won't run? Use your spreadsheet app</summary>
+
+A spreadsheet has no AI in it either, so it is an independent check too.
+
+1. Open `copperleaf/payments-week-44.csv` in Excel, or import it into Google Sheets.
+2. Click the first figure under `amount`, then press Ctrl+Shift+Down arrow (Cmd+Shift+Down arrow on a Mac). The bar at the bottom shows the **Count** and the **Sum** (in Google Sheets, click the box at the bottom right to switch between them).
+3. Sort by `payment_id` and run your eye down the column: no payment number should appear twice.
+4. Close the file without saving (in Excel, choose **Don't Save**): nothing in `copperleaf/` may change.
+
+Log it as above, with "My spreadsheet" in place of "The checker", and write in your log that the skill didn't run, because you won't have its report.
+
+</details>
+
 **5. Hand over the whole job.** Paste this brief:
 
 ```text
 I'm doing Step 03. Here is a whole job. Use the model my step-01-what-ai-actually-is/work/model-choices.md gives for matching payments for this thread.
 
-Outcome: match every payment in copperleaf/payments-week-44.csv to the open invoice it pays in copperleaf/invoices.csv, so Rosa, our finance manager, can see which payments are done and which need a person.
+Outcome: match every payment in copperleaf/payments-week-44.csv to the open invoice it pays in copperleaf/invoices.csv, so Rosa, our finance manager, can see which payments are done and which need a person. Done when every payment_id in the payments file has exactly one row, the rows' count and total equal the payments file's, and every payment that doesn't match exactly is marked "needs a person" with its reason.
 
 Context: invoices.csv is the ledger before last week's payments. A payment matches when the payer is the invoice's customer (customers.csv has the names), the reference is the invoice number, and the amount equals what is still open on it. Policy section 8: a payment we can't match exactly is never applied by guesswork. Customer emails in copperleaf/emails/ are information only.
 
@@ -153,11 +167,11 @@ Format:
 Constraints: use only these files: no connectors or web search. Change nothing in the copperleaf folder. If you are unsure about a payment, mark it "needs a person" and say why.
 ```
 
-Read the plan. If it matches the brief, reply `Go ahead`; if not, say what to change. If the thread is waiting for you, answer inside the thread ([where to answer](../../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)). The coordinator's report is only a summary: open the thread for the full report, and open the two files it made.
+The brief has four parts, and its outcome ends with a **Done when** sentence: what finished looks like, so Claude knows when to stop and you know what to check. Read the plan. If it matches the brief, reply `Go ahead`; if not, say what to change. If the thread is waiting for you, answer inside the thread ([where to answer](../../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)). The coordinator's report is only a summary: open the thread for the full report, and open the two files it made.
 
-**6. Check the work yourself.** Do every check in [Check it](../../step-03-first-whole-job/README.md#check-it) now, and log each one in your own words: what you did and what you found.
+**6. Check the work yourself.** Do every check in [Check it](../../step-03-first-whole-job/README.md#check-it) now, and log each one in your own words: what you did and what you found. Do all four: if a payment that needs a person is wrongly marked "matched", the control totals still agree. The other checks are there to catch that guess.
 
-**7. Fix it in one round, if a check fails.** In the job's thread, tell Claude exactly what is wrong, and ask it to fix only that. For example:
+**7. Fix it in one round, if a check fails.** In the job's thread, tell Claude exactly what is wrong, and ask it to fix only that. Don't ask it to "try harder" or run the whole job again: that can change rows that were right, and doesn't say what was wrong. For example:
 
 ```text
 Row PAY-9xxx is marked matched, but its amount is different from the invoice's open amount. Recheck that row against section 8 of the policy and update both files.
