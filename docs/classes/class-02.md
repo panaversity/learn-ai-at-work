@@ -52,7 +52,7 @@
 | Start | Do | Where | Done when |
 | --- | --- | --- | --- |
 | 0:00 | Concept talk: Markdown, and a brief | — | — |
-| 0:15 | Same facts in two shapes; the policy on one page; check every bullet | Step 02, instructions 1 to 3 | Every bullet has your verdict |
+| 0:15 | Same facts in two shapes; the policy on one page; practise the check, then check every bullet | Step 02, instructions 1 to 3 | Every bullet has your verdict |
 | 1:05 | Sync, check it reads the files, set up your log | Step 03, instructions 1 and 3 | Your control totals are written down |
 | 1:20 | Hand over the whole matching job | Step 03, instruction 5 | `payment-matches.csv` and the summary |
 | 1:50 | Check the work yourself (and fix it in one round if a check fails) | Step 03, instructions 6 and 7 | Every check logged |
@@ -62,7 +62,7 @@
 
 ### Step 02: Markdown: One Page, Checked
 
-Today: instructions 1, 2, 3, in this order. The [step itself](../../step-02-markdown/README.md) has the reading, the full **Check it** list and everything for home.
+Today: instructions 1, 2, 2a, 3, in this order. The [step itself](../../step-02-markdown/README.md) has the reading, the full **Check it** list and everything for home.
 
 > 🛠️ **Work with the [Panaversity AI Method](../../docs/panaversity-ai-method.md).** Read Copperleaf's ask and the submission checklist first, use the prompts below as your brief, then check and keep your work as **Check it** and **Keep it** say.
 
@@ -72,7 +72,19 @@ Today: instructions 1, 2, 3, in this order. The [step itself](../../step-02-mark
 In a new thread called Step 02 page: I'm doing Step 02; do all its work in this thread, and never commit or push. Show the five largest payments in copperleaf/payments-week-44.csv as a Markdown table (payer, amount, reference), then the same table in a code block, then as a plain list Ben could paste into an email. Show only those five, and say nothing about the rest of the file.
 ```
 
+If Claude shows you a plan first, as your project instructions ask it to before a big job, read it and reply `Go ahead` in the thread, or say what to change. Do the same for the prompts that follow.
+
 Copy the code block (its copy button) into a plain text editor (Notepad on Windows, or TextEdit set to plain text with **Format → Make Plain Text** on a Mac): you see the `|` marks. Select the first table on screen and paste it into a new email: you see a table. Do all three versions show the same five payers and amounts? The shape may change; the facts must not. Then check they really are the five largest: open `copperleaf/payments-week-44.csv` in your spreadsheet app and sort the **amount** column, largest first.
+
+So ask for the shape the next reader needs ([0.2.2](https://agentfactory.panaversity.org/how-ai-works/markdown/what-comes-back/)):
+
+| Next reader | Ask for |
+| --- | --- |
+| An AI, or you later, to check it | A Markdown page |
+| A person who signs or files it | A Word or PDF document |
+| A spreadsheet | A CSV file |
+| A person reading on a screen | A web page |
+| A plain text box, such as a web form | Plain text, with no Markdown |
 
 From here on, paste each prompt in the **Step 02 page** thread (open it from the Overview pane) unless an instruction says otherwise.
 
@@ -89,6 +101,40 @@ Write step-02-markdown/work/credit-policy-summary.md: one page, no more than 25 
 ```
 
 Open the file and look at its shape: the title, the version line, a `##` heading per topic, and a section mark at the end of every bullet. A page of 25 bullets can't carry every line of an 11-section policy, so some rules will be left out. Instruction 3 shows you the ones that matter.
+
+**2a. Practise the check on six lines.** Before you check Claude's page, try the check on a small summary, on your own and without AI. The rules and the summary are made up for this exercise; they aren't in your `copperleaf` folder.
+
+The travel rules, version 3.0:
+
+- 2.1 Claims are submitted within 30 days of the trip.
+- 3.1 A hotel costs up to 12,000 a night, or up to 18,000 in a capital city.
+- 3.4 The daily meal allowance is 3,000.
+- 4.2 A claim up to 50,000 is approved by the line manager; a claim above 50,000, by the Finance Manager.
+- 5.1 A receipt is needed for every item over 1,000.
+- 6.3 Flights are economy class, unless the flight is longer than 6 hours.
+- Appendix A, old rules (do not apply): daily meal allowance 2,500.
+
+The summary to check:
+
+| # | Bullet | Right or wrong? |
+| --- | --- | --- |
+| 1 | Submit claims within 30 days of the trip (2.1) | |
+| 2 | Hotels: up to 12,000 a night (3.1) | |
+| 3 | Meals: 2,500 a day (3.4) | |
+| 4 | Claims up to 50,000: the line manager approves; above that, the Finance Manager (4.2) | |
+| 5 | A receipt for every item (5.1) | |
+| 6 | Flights: economy, unless longer than 6 hours (6.3) | |
+
+For each bullet, ask: does it say all the rule says, and nothing more? Decide on all six before you open the answers.
+
+<details>
+<summary>Answers (open them after your six verdicts)</summary>
+
+Three are wrong, and they look as neat as the right ones. **2** drops half the rule: "or up to 18,000 in a capital city". **3** is the old rule from Appendix A, with today's section number on it. **5** drops "over 1,000". Bullets 1, 4 and 6 are right.
+
+</details>
+
+Look for the same three mistakes in instruction 3: half a rule missing, an old rule, and a dropped limit.
 
 **3. Let Claude check, then give every row your verdict.** Paste:
 
@@ -109,7 +155,7 @@ Claude's flag is a pointer, not a check: it can miss a mistake, or flag a line t
 - **Every other row:** open the policy in your fork on GitHub, press Ctrl+F (Cmd+F on a Mac) and search 3 or 4 words from the middle of the quote (bold marks can stop a longer search). Is it in the section named? Does the bullet say all the line says, and nothing more?
 - **Left out:** read the 3 left-out rules. Does the finance team need each one on the page?
 
-Then type your verdicts in one line, and Claude writes them in your words, for example: `Verdicts: 1 and 2 yes, section 11; 3 drops "or 10 percent over the limit"; 4 to 9 yes, section 11; …`. Claude's quote is evidence; your verdict is the check.
+Then type your verdicts in one line, and Claude writes them in your words, for example: `Verdicts: 1 and 2 yes, section 11; 3 drops "or 10 percent over the limit"; 4 to 9 yes, found with Ctrl+F; …`. Claude's quote is evidence; your verdict is the check.
 
 ### Step 03: Your First Whole Job
 
