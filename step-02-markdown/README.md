@@ -8,7 +8,7 @@ Learn the simple language AI reads and writes. You turn Copperleaf's credit poli
 
 > ⏱️ **About 2 to 2½ hours**, including the reading. Good places to pause: after instruction 2 and after instruction 4. Your files stay in your folder.
 
-> ⭐ **Core path: about 1 hour.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and do everything else. Read [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+> ⭐ **Core path: about 1 hour.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and instruction 1a (marked ➕), and do everything else. Read [0.2.3 A copy you can check](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
 
 > 🎓 **Semester edition, class 2.** In class: instructions 1 to 3. At home: instructions 4 to 6, the must-read lesson, the Check yourself round, the practice questions and the Finish. Skip the ➕ instructions ([class 2 workspace](../docs/classes/class-02.md); [how the semester edition works](../docs/semester-edition.md)).
 
@@ -36,7 +36,7 @@ You opened a Markdown file, the credit policy, in [Step 00](../step-00-readiness
 - How Markdown looks in the app, in a plain text editor and in an email.
 - How to change a page's shape without changing its facts.
 - How to check a summary against its source quickly, and spot what it left out.
-- How to use a page as an AI's only source.
+- How to use a page as an AI's only source, and spot when the AI fills a gap the page leaves.
 
 ## What you will make
 
@@ -51,6 +51,7 @@ You opened a Markdown file, the credit policy, in [Step 00](../step-00-readiness
 - **Markdown:** plain text with a few marks: `#` headings, `-` lists, `**bold**`, `|` tables. *Typed notes on how text should look.*
 - **Rendered:** shown as a neat page by the app; a plain text box shows the marks. *The printed page, not the draft.*
 - **Code block:** text shown exactly as typed, marks and all. *A glass case: nothing inside gets formatted.*
+- **Specification:** a short request with one line for each thing the result must have. *An order form you tick the finished job against.*
 - **Source mark:** the section a rule came from, written after it, such as "(4.1)". *A footnote pointing to the rule.*
 - **Superseded rule:** a replaced rule that must not be used; Copperleaf lists its old rules in Appendix A. *An old rule kept on file.*
 - **Line-by-line check:** marking each line of a copy right or wrong against its source. *Ticking a copy against the original.*
@@ -65,9 +66,31 @@ You opened a Markdown file, the credit policy, in [Step 00](../step-00-readiness
 In a new thread called Step 02 page: I'm doing Step 02; do all its work in this thread, and never commit or push. Show the five largest payments in copperleaf/payments-week-44.csv as a Markdown table (payer, amount, reference), then the same table in a code block, then as a plain list Ben could paste into an email. Show only those five, and say nothing about the rest of the file.
 ```
 
+If Claude shows you a plan first, as your project instructions ask it to before a big job, read it and reply `Go ahead` in the thread, or say what to change. Do the same for the prompts that follow.
+
 Copy the code block (its copy button) into a plain text editor (Notepad on Windows, or TextEdit set to plain text with **Format → Make Plain Text** on a Mac): you see the `|` marks. Select the first table on screen and paste it into a new email: you see a table. Do all three versions show the same five payers and amounts? The shape may change; the facts must not. Then check they really are the five largest: open `copperleaf/payments-week-44.csv` in your spreadsheet app and sort the **amount** column, largest first.
 
+So ask for the shape the next reader needs ([0.2.2](https://agentfactory.panaversity.org/how-ai-works/markdown/what-comes-back/)):
+
+| Next reader | Ask for |
+| --- | --- |
+| An AI, or you later, to check it | A Markdown page |
+| A person who signs or files it | A Word or PDF document |
+| A spreadsheet | A CSV file |
+| A person reading on a screen | A web page |
+| A plain text box, such as a web form | Plain text, with no Markdown |
+
 From here on, paste each prompt in the **Step 02 page** thread (open it from the Overview pane) unless an instruction says otherwise.
+
+**➕ 1a. Give messy notes a shape.** A paragraph hides which line is a rule and which is only a remark, so the AI has to guess ([0.2.1](https://agentfactory.panaversity.org/how-ai-works/markdown/markdown-going-in/)). Here are some travel notes of Ben's, made up for this exercise. Paste:
+
+```text
+Put these notes in Markdown under three headings: Rules, Remarks, Open questions. Keep Ben's facts and add none. Show the page here; don't write a file.
+
+Ali says meals are 2,500 a day, Rosa says 3,000 now, hotels up to 12,000 I think, more in a capital city, and ask Rosa about the trade fair trip.
+```
+
+Which lines did Claude put under Rules, and does anything in the notes prove they are rules? Now check each one against the travel rules in instruction 2a, and tell Claude which lines to correct or move. The headings show what each line claims to be; only the source shows whether it is right.
 
 **2. Turn the policy into one page.** The prompt is a short specification: one line for each thing the page must have, so each line becomes a tick on the finished page ([0.2.3](https://agentfactory.panaversity.org/how-ai-works/markdown/one-short-specification/)). Paste:
 
@@ -82,6 +105,40 @@ Write step-02-markdown/work/credit-policy-summary.md: one page, no more than 25 
 ```
 
 Open the file and look at its shape: the title, the version line, a `##` heading per topic, and a section mark at the end of every bullet. A page of 25 bullets can't carry every line of an 11-section policy, so some rules will be left out. Instruction 3 shows you the ones that matter.
+
+**2a. Practise the check on six lines.** Before you check Claude's page, try the check on a small summary, on your own and without AI. The rules and the summary are made up for this exercise; they aren't in your `copperleaf` folder.
+
+The travel rules, version 3.0:
+
+- 2.1 Claims are submitted within 30 days of the trip.
+- 3.1 A hotel costs up to 12,000 a night, or up to 18,000 in a capital city.
+- 3.4 The daily meal allowance is 3,000.
+- 4.2 A claim up to 50,000 is approved by the line manager; a claim above 50,000, by the Finance Manager.
+- 5.1 A receipt is needed for every item over 1,000.
+- 6.3 Flights are economy class, unless the flight is longer than 6 hours.
+- Appendix A, old rules (do not apply): daily meal allowance 2,500.
+
+The summary to check:
+
+| # | Bullet | Right or wrong? |
+| --- | --- | --- |
+| 1 | Submit claims within 30 days of the trip (2.1) | |
+| 2 | Hotels: up to 12,000 a night (3.1) | |
+| 3 | Meals: 2,500 a day (3.4) | |
+| 4 | Claims up to 50,000: the line manager approves; above that, the Finance Manager (4.2) | |
+| 5 | A receipt for every item (5.1) | |
+| 6 | Flights: economy, unless longer than 6 hours (6.3) | |
+
+For each bullet, ask: does it say all the rule says, and nothing more? Decide on all six before you open the answers.
+
+<details>
+<summary>Answers (open them after your six verdicts)</summary>
+
+Three are wrong, and they look as neat as the right ones. **2** drops half the rule: "or up to 18,000 in a capital city". **3** is the old rule from Appendix A, with today's section number on it. **5** drops "over 1,000". Bullets 1, 4 and 6 are right.
+
+</details>
+
+Look for the same three mistakes in instruction 3: half a rule missing, an old rule, and a dropped limit.
 
 **3. Let Claude check, then give every row your verdict.** Paste:
 
@@ -102,7 +159,7 @@ Claude's flag is a pointer, not a check: it can miss a mistake, or flag a line t
 - **Every other row:** open the policy in your fork on GitHub, press Ctrl+F (Cmd+F on a Mac) and search 3 or 4 words from the middle of the quote (bold marks can stop a longer search). Is it in the section named? Does the bullet say all the line says, and nothing more?
 - **Left out:** read the 3 left-out rules. Does the finance team need each one on the page?
 
-Then type your verdicts in one line, and Claude writes them in your words, for example: `Verdicts: 1 and 2 yes, section 11; 3 drops "or 10 percent over the limit"; 4 to 9 yes, section 11; …`. Claude's quote is evidence; your verdict is the check.
+Then type your verdicts in one line, and Claude writes them in your words, for example: `Verdicts: 1 and 2 yes, section 11; 3 drops "or 10 percent over the limit"; 4 to 9 yes, found with Ctrl+F; …`. Claude's quote is evidence; your verdict is the check.
 
 **4. Fix what you found.** Paste, with your own findings in place of the brackets:
 
@@ -112,6 +169,8 @@ Fix the page for each row I marked wrong, from the policy: [their numbers]. Add 
 
 Open the page again: each fixed line should match its quote, and each added rule should end with its section. Find each new quote once and give it your verdict. A page a little over 25 bullets is fine, if the extra lines are rules the team needs.
 
+This page is now the one everyone works from. When the policy changes, change the page first and check the new line, then make any copy (an email, a Word file) again from it. A copy fixed by hand no longer matches its page.
+
 **5. Use the page alone.** Open a new [incognito chat](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary) (if one is open, close it with the **X** at the top right, then click the ghost icon). It keeps connectors and web search on, so the prompt rules them out. Attach only `credit-policy-summary.md` and ask:
 
 ```text
@@ -120,16 +179,19 @@ Answer each with its section mark:
 1. When is an account put on hold?
 2. Who can approve a credit note of 1,800?
 3. What are the payment terms?
+4. Do we give a discount for paying early?
 ```
 
-Compare each answer with your checked rows, not the policy. Does any answer add something the page doesn't say?
+Compare the first three answers with your checked rows, not the policy. Does any answer add something the page doesn't say?
+
+The fourth is a test: neither the policy nor your page says anything about a discount. The answer you want is that the page doesn't say. A confident "yes" or "no" is the AI filling the gap. If that happens, add `If the page doesn't answer a question, say so.` to the prompt, ask again in a new incognito chat, and see what changes.
 
 **6. Answer Rosa, keep a rule, and reflect.** First do the book's [Check yourself](https://agentfactory.panaversity.org/how-ai-works/markdown/check-yourself/) round on your own, without AI help. Then paste:
 
 ```text
 Help me finish step-02-markdown/NOTES.md, in the layout of docs/notes-template.md. Ask me one at a time, push back once on a vague answer, and write my words:
 1. What the payments table looked like in the text editor and in the email.
-2. The page-only chat's three answers, and whether each matched my checked rows.
+2. The page-only chat's four answers: whether the first three matched my checked rows, and what it said about the discount.
 3. My reply to Rosa: is the page ready, and what is the proof?
 4. My Check yourself score in each domain, and what I'll re-read for any under 70 percent.
 5. My route (semester edition, core path, full route or fast track), and my hours in class, at home and in total.
@@ -141,7 +203,7 @@ Then suggest one line for our project instructions that makes this step's check 
 
 Expect something like "When you summarise rules, end each line with its section, and use only the rules in force."
 
-Now see what the rule changes. In your project's main chat, send `In a new thread that sees only this message: From Copperleaf's credit policy, give Ben a three-line summary of who can approve credit notes and write-offs.` ([a fresh thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)). Open that thread and read its own reply: does each line end with its section and give today's limits (2,500, not the old 1,000)? Add the line to your project instructions ([Step 00, A7](../step-00-readiness-check/README.md#then-your-claude-project)), your Worker's second rule, and send the same message again. Compare the two replies: the second should carry both on its own. You started with a policy nobody reads; you end with a page you have proved and a Worker that writes summaries you can check.
+Now see what the rule changes. In your project's main chat, send `In a new thread that sees only this message: From Copperleaf's credit policy, give Ben a three-line summary of who can approve credit notes and write-offs.` ([a fresh thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)). Open that thread, give it the go-ahead if it shows a plan, and read its own reply: does each line end with its section and give today's limits (2,500, not the old 1,000)? Add the line to your project instructions ([Step 00, A7](../step-00-readiness-check/README.md#then-your-claude-project)), your Worker's second rule, and send the same message again. Compare the two replies: the second should carry both on its own. You started with a policy nobody reads; you end with a page you have proved and a Worker that writes summaries you can check.
 
 ## Optional: repeat it in ChatGPT
 
@@ -167,7 +229,7 @@ Most of these are in your check table, so this is one read of `work/policy-check
 - [ ] **Nothing needed is left out.** You read the 3 left-out rules, and the ones the team needs are on the page with their sections.
 - [ ] **One page:** no more than 25 bullets (plus any left-out rules you added), with the version, effective date and owner at the top.
 - [ ] **The five payments are the five largest.** You sorted the amount column yourself.
-- [ ] **It works alone.** The three page-only answers match your checked rows and add nothing.
+- [ ] **It works alone.** The first three page-only answers match your checked rows and add nothing, and you noted whether the chat admitted that the page doesn't cover the discount.
 - [ ] **The rule works.** After you added it, the fresh thread's summary for Ben (read in the thread) came back with sections and today's limits, unasked, and you can say what changed from the reply before the rule.
 
 <details>
@@ -186,6 +248,8 @@ The rules your summary must carry, as version 4.0 states them:
 - Write-offs up to **250** by the Finance Manager, the Owner above.
 - Unmatched money followed up within **5 working days**.
 - Bank-detail changes need a phone call-back on the number on file and the Finance Manager's approval.
+
+Instruction 5's discount question has no answer on the page or in the policy, so "the page doesn't say" is right. "No, there is no discount" is a guess too: the page is silent, which isn't the same as no.
 
 The usual mistakes are dropping "or 10 percent over the limit", quoting an Appendix A figure as current, and, on a 25-bullet page, leaving out one of the rules above (the dispute days, the 5 working days or the bank call-back). Claude's left-out list differs from run to run: judge it against the list above.
 
