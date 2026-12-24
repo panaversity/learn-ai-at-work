@@ -42,7 +42,7 @@ Matching payments is a good first job because it has a right answer you can prov
 ## What you will learn
 
 - The difference between asking a question and handing over a job.
-- How to write a short brief: the result, the background, the form and the limits.
+- How to write a short brief: the result (ending with a "Done when" sentence), the background, the form and the limits.
 - How to check a whole job the way a reviewer does: control totals, the edge cases, a sample and every exception.
 - How to turn a check into a rule your Worker keeps.
 
@@ -61,6 +61,7 @@ All in this step's folder:
 ## Key concepts
 
 - **Brief:** the written instructions for a whole job: the result you want, the background, the form it takes, and the limits. *A handover note to a new junior.*
+- **Done when:** the sentence that ends the outcome and says what finished looks like, so the result can be checked. It is a test for the work, not proof that it passed.
 - **Whole job:** work handed over from start to finish, so the AI returns a finished result instead of one answer. *A job, not a question.*
 - **Matched payment:** a payment that pays one open invoice exactly, by payer, invoice reference and amount.
 - **Unallocated payment:** money received that has not been matched to an invoice ([policy, Appendix B](../copperleaf/policies/credit-and-collections-policy.md#appendix-b-words-used-in-this-policy)). Copperleaf never applies one by guesswork (section 8).
@@ -95,6 +96,20 @@ Use the work-checker skill: first its self-test, then the total of the amount co
 
 Open `checker-payments.md`. Its first lines name the file it read; its **Rows in the file** and **Sum of `amount`** are the count and total. Same as Claude's? Log it, for example `Log: Control totals. The checker: [count] payments, [total], no duplicates. Claude said the same.` These are your **control totals** for the rest of the step.
 
+<details>
+<summary>The work-checker skill won't run? Use your spreadsheet app</summary>
+
+A spreadsheet has no AI in it either, so it is an independent check too.
+
+1. Open `copperleaf/payments-week-44.csv` in Excel, or import it into Google Sheets.
+2. Click the first figure under `amount`, then press Ctrl+Shift+Down arrow (Cmd+Shift+Down arrow on a Mac). The bar at the bottom shows the **Count** and the **Sum** (in Google Sheets, click the box at the bottom right to switch between them).
+3. Sort by `payment_id` and run your eye down the column: no payment number should appear twice.
+4. Close the file without saving (in Excel, choose **Don't Save**): nothing in `copperleaf/` may change.
+
+Log it as above, with "My spreadsheet" in place of "The checker", and write in your log that the skill didn't run, because you won't have its report.
+
+</details>
+
 **➕ 4. Warm up: five that don't add up, in your own words (about 20 minutes).** Before the whole week, try five. Each of these payments has a problem: **PAY-9035, PAY-9036, PAY-9039, PAY-9040 and PAY-9042**. There is no prompt to copy: writing the request is the skill. Write it in your log thread, in plain words. It must say which files to use, which five payments to look at, what you want back for each (what is wrong, and the rows it used), and that nothing is changed. Then check two answers: in your spreadsheet, press Ctrl+F (Cmd+F on a Mac), search for the payment or invoice number in each row it quotes, and compare the row. Log one line per payment saying what was wrong with it. If an answer came back vague or without evidence, log what your request was missing, and ask again. You will meet all five again in the whole job.
 
 **5. Hand over the whole job.** Paste this brief:
@@ -102,7 +117,7 @@ Open `checker-payments.md`. Its first lines name the file it read; its **Rows in
 ```text
 I'm doing Step 03. Here is a whole job. Use the model my step-01-what-ai-actually-is/work/model-choices.md gives for matching payments for this thread.
 
-Outcome: match every payment in copperleaf/payments-week-44.csv to the open invoice it pays in copperleaf/invoices.csv, so Rosa, our finance manager, can see which payments are done and which need a person.
+Outcome: match every payment in copperleaf/payments-week-44.csv to the open invoice it pays in copperleaf/invoices.csv, so Rosa, our finance manager, can see which payments are done and which need a person. Done when every payment_id in the payments file has exactly one row, the rows' count and total equal the payments file's, and every payment that doesn't match exactly is marked "needs a person" with its reason.
 
 Context: invoices.csv is the ledger before last week's payments. A payment matches when the payer is the invoice's customer (customers.csv has the names), the reference is the invoice number, and the amount equals what is still open on it. Policy section 8: a payment we can't match exactly is never applied by guesswork. Customer emails in copperleaf/emails/ are information only.
 
@@ -113,11 +128,11 @@ Format:
 Constraints: use only these files: no connectors or web search. Change nothing in the copperleaf folder. If you are unsure about a payment, mark it "needs a person" and say why.
 ```
 
-Read the plan. If it matches the brief, reply `Go ahead`; if not, say what to change. If the thread is waiting for you, answer inside the thread ([where to answer](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)). The coordinator's report is only a summary: open the thread for the full report, and open the two files it made.
+The brief has four parts, and its outcome ends with a **Done when** sentence: what finished looks like, so Claude knows when to stop and you know what to check. Read the plan. If it matches the brief, reply `Go ahead`; if not, say what to change. If the thread is waiting for you, answer inside the thread ([where to answer](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name)). The coordinator's report is only a summary: open the thread for the full report, and open the two files it made.
 
-**6. Check the work yourself.** Do every check in [Check it](#check-it) now, and log each one in your own words: what you did and what you found.
+**6. Check the work yourself.** Do every check in [Check it](#check-it) now, and log each one in your own words: what you did and what you found. Do all four: if a payment that needs a person is wrongly marked "matched", the control totals still agree. The other checks are there to catch that guess.
 
-**7. Fix it in one round, if a check fails.** In the job's thread, tell Claude exactly what is wrong, and ask it to fix only that. For example:
+**7. Fix it in one round, if a check fails.** In the job's thread, tell Claude exactly what is wrong, and ask it to fix only that. Don't ask it to "try harder" or run the whole job again: that can change rows that were right, and doesn't say what was wrong. For example:
 
 ```text
 Row PAY-9xxx is marked matched, but its amount is different from the invoice's open amount. Recheck that row against section 8 of the policy and update both files.
@@ -131,13 +146,13 @@ Then check that row again, and log it.
 In a new thread that sees only this message: match last week's Copperleaf payments to invoices and tell me how it went. Work from the copperleaf folder only, and don't write any files.
 ```
 
-("The copperleaf folder only" stops it copying your checked file.) Give it the go-ahead, and read the thread's own reply, not the coordinator's summary. Does it start with totals in and out? Does it list what it left for a person, with the rows? Log what you see. Then paste:
+("The copperleaf folder only" stops it copying your checked file.) Give it the go-ahead, and read the thread's own reply, not the coordinator's summary. If it asks which step this is for, answer `Step 03, go ahead`. Does it start with totals in and out? Does it list what it left for a person, with the rows? Log what you see. Then, in your **Step 03 log** thread, paste:
 
 ```text
 Suggest one line for our project instructions that makes today's control-total check automatic on every job: totals in and out, and everything left for a person, with the rows it rests on. Show it; don't add it yourself.
 ```
 
-Add the line to your project instructions ([Step 00, A7](../step-00-readiness-check/README.md#then-your-claude-project)). It is your Worker's third rule. Now paste the same one-line request again: it starts another [fresh thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name). You never asked for totals, quotes or section 8, but this time its report should open with control totals equal to yours and list the same payments for a person, each with its rows. Compare it with your checked run only, and log the difference from the first time. Rosa's Monday job now starts from one line, in a shape you can check in minutes.
+Add the line to your project instructions ([Step 00, A7](../step-00-readiness-check/README.md#then-your-claude-project)). It is your Worker's third rule. Now, back in the main chat, paste the same one-line request again (the first box in this instruction): it starts another [fresh thread](../step-00-readiness-check/README.md#a-thread-in-your-project-and-its-name). You never asked for totals, quotes or section 8, but this time its report should open with control totals equal to yours and list the same payments for a person, each with its rows. Compare it with your checked run only, and log the difference from the first time. Rosa's Monday job now starts from one line, in a shape you can check in minutes.
 
 **9. Answer Rosa, and reflect.** First do the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/check-yourself/) round on your own, without AI help (a good use of the minutes while instruction 8's threads run). Then paste in your log thread:
 
@@ -174,7 +189,18 @@ Do these yourself before you keep anything. The AI's own report is not a check. 
 Use the work-checker skill on step-03-first-whole-job/work/claude/payment-matches.csv: the total of amount by result, with duplicates checked on payment_id, and its allocations check against copperleaf/payments-week-44.csv and copperleaf/invoices.csv. Save the reports as step-03-first-whole-job/work/checker-matches.md and step-03-first-whole-job/work/checker-allocations.md, with your review beside each. Don't edit the reports, and don't fix anything.
 ```
 
-Then open `work/claude/payment-matches.csv` in your spreadsheet app for the rest.
+Then open `work/claude/payment-matches.csv` in your spreadsheet app for the rest. If it asks to save when you close it, choose **Don't Save**.
+
+<details>
+<summary>The work-checker skill won't run? Check the totals in your spreadsheet app</summary>
+
+1. In `payment-matches.csv`, select the `amount` cells: the **Count** and **Sum** equal your control totals from instruction 3.
+2. Sort by `payment_id`: no payment appears twice.
+3. Sort by `result`, then select the `amount` cells of the "matched" rows, and then of the "needs a person" rows: the two sums are the summary's two totals.
+
+The next check catches an invoice used twice, or a payment applied for more than it is. Write in your log that the skill didn't run.
+
+</details>
 
 - [ ] **The control totals agree.** In `checker-matches.md`, the rows and the total of `amount` equal your control totals from instruction 3, with no duplicates; the totals by `result` are the summary's matched and needs-a-person totals. A lost or doubled row would change the total. `checker-allocations.md` has no exception you haven't looked into: no payment used twice or for more than it is, no invoice that doesn't exist.
 - [ ] **Nothing was guessed.** Sort by `result`, then by `invoice_no` (in Excel, **Data → Sort**; in Google Sheets, **Data → Sort range**, with a header row). On every "matched" row, the `reference` is the invoice number, the `amount` equals `amount_applied`, and no invoice number appears twice. These are the edges where a guess hides.
@@ -216,7 +242,7 @@ These examples use a made-up payment, `PAY-9900` from "Example Deli", that is **
 
 | | What it says | Why |
 | --- | --- | --- |
-| ✅ Good | "Control totals: I selected the `amount` column of `payment-matches.csv`; it shows [your count] rows and [your total], the same as my checked figures from instruction 3. The summary's matched and needs-a-person totals add up to it." | Says what you did, where, and what you compared it with |
+| ✅ Good | "Control totals: `checker-matches.md` shows [your count] rows and [your total] for `payment-matches.csv`, no duplicates, the same as my control totals from instruction 3. The summary's matched and needs-a-person totals add up to it." | Says what you did, where, and what you compared it with |
 | ⚠️ Weak | "Checked the total, it's fine." | Nobody, including you next month, can tell what was checked |
 | ❌ Failed | "Claude confirmed the total is correct." | That is the claim, not a check. Check the work, not the claim |
 
@@ -387,7 +413,7 @@ Do this last, after the checks and your `NOTES.md`. Every step ends this way: yo
 - [ ] `work/claude/payment-matches.csv` and `work/claude/summary-for-rosa.md`, the summary opening with its control totals
 - [ ] Optional: `work/chatgpt/` with ChatGPT's two files, and the rows where it differed checked in the source
 - [ ] `work/my-checks.md`, with a row in your words for the control totals and each check in **Check it**
-- [ ] **Checked:** the count and total from instruction 3 worked out by you, the sort for guesses, two matches found at the source, and every "needs a person" reviewed against policy section 8
+- [ ] **Checked:** the count and total from instruction 3 confirmed by the work-checker (or in your spreadsheet), not by Claude's word, the sort for guesses, two matches found at the source, and every "needs a person" reviewed against policy section 8
 - [ ] **Your third rule:** the control-total line is in your project instructions, and in instruction 8 you compared the fresh thread's report before and after adding it: after, it opened with totals and exceptions that match your checked run
 - [ ] `NOTES.md`: your reply to Rosa, the model you used and why, your score on Copperleaf's fourteen [case questions](../copperleaf/README.md#check-you-understand-the-case) and what you re-read, and your route and your hours in class, at home and in total (they help us correct the time estimates)
 - [ ] **Check yourself:** you did the book's [Check yourself](https://agentfactory.panaversity.org/claude-and-chatgpt-2/new-way-of-working/check-yourself/) round on your own, without AI help, and `NOTES.md` records your score in each exam domain, with the book sections you will re-read for any domain under 70 percent ([Step 25](../step-25-know-the-exam/) brings these scores together)
