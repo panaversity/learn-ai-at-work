@@ -558,7 +558,7 @@ Most AI courses teach you to build agents. *The AI Agent Factory* teaches you to
 
 **Going further on track 3, and joining tracks 2 and 3:** bootcamp 5 makes the Academy's worker ambient and free of any one model, bootcamp 6 shows that a worker on Claude runtimes and one on an open stack are mostly the same bricks, and bootcamp 7 takes it into the physical world.
 
-**Where you go next.** To build for clients, go on to bootcamp 2, [Build and Sell MCP Apps](https://github.com/panaversity/learn-mcp) (see [What comes next](#what-comes-next) for what carries over). To start your own company, go straight to bootcamp 4, [The AI-Native Founders Academy](https://github.com/panaversity/learn-ai-native-startup), which needs no other program first.
+**Where you go next.** To build for clients, go on to bootcamp 2, [Build and Sell MCP Apps](https://github.com/panaversity/learn-mcp) (see [What comes next](#what-comes-next) for what carries over). To start your own company, go straight to bootcamp 4, [The AI-Native Founders Academy](https://github.com/panaversity/learn-ai-native-startup), which needs no other program first. This bootcamp is stage 1 of 4, AI-Assisted Builder. See the whole climb in the book's [AI-Native Engineer Roadmap](https://agentfactory.panaversity.org/fde-2027-master-plan/#the-ai-native-engineer-roadmap).
 
 ## License
 
